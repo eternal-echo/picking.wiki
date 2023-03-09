@@ -20,4 +20,12 @@ A Comparative Study of Object Detection Algorithms: SSD, Faster R-CNN, and YOLO:
 A Review on Deep Learning Techniques Applied to Semantic Segmentation: This is a survey paper that reviews various deep learning techniques applied to semantic segmentation, which is a task of assigning a label to each pixel in an image. It also covers some applications of semantic segmentation such as medical imaging and autonomous driving.  
 
 ## 参考文献
-N. M. Krishna, R. Y. Reddy, M. S. C. Reddy, K. P. Madhav and G. Sudham, "Object Detection and Tracking Using Yolo," 2021 Third International Conference on Inventive Research in Computing Applications (ICIRCA), Coimbatore, India, 2021, pp. 1-7, doi: 10.1109/ICIRCA51532.2021.9544598.
+N. M. Krishna, R. Y. Reddy, M. S. C. Reddy, K. P. Madhav and G. Sudham, "Object Detection and Tracking Using Yolo," 2021 Third International Conference on Inventive Research in Computing Applications (ICIRCA), Coimbatore, India, 2021, pp. 1-7, doi: 10.1109/ICIRCA51532.2021.9544598.  
+
+[J. Peng, W. Liu, T. You and B. Wu, "Improved YOLO-V3 Workpiece Detection Method for Sorting," 2020 5th International Conference on Robotics and Automation Engineering (ICRAE), Singapore, Singapore, 2020, pp. 70-75, doi: 10.1109/ICRAE50850.2020.9310804.](https://ieeexplore.ieee.org/document/9310804)    
+
+[Y. Mao, C. Chen and Z. Pan, "Intelligent Sorting System," 2022 7th International Conference on Cloud Computing and Big Data Analytics (ICCCBDA), Chengdu, China, 2022, pp. 311-315, doi: 10.1109/ICCCBDA55098.2022.9778939.](https://ieeexplore.ieee.org/document/9778939)  
+
+[P. Xin and Z. X. Dong, "Intellegent Coal Gangue Sorting System Based on YOLOv5," 2022 Asia Conference on Algorithms, Computing and Machine Learning (CACML), Hangzhou, China, 2022, pp. 482-486, doi: 10.1109/CACML55074.2022.00088.](https://ieeexplore.ieee.org/document/9852624)
+
+[L. Bohong and W. Xinpeng, "Garbage Detection Algorithm Based on YOLO v3," 2022 IEEE International Conference on Electrical Engineering, Big Data and Algorithms (EEBDA), Changchun, China, 2022, pp. 784-788, doi: 10.1109/EEBDA53927.2022.9744738.](https://ieeexplore.ieee.org/document/9744738/)
