@@ -2,6 +2,6 @@
 设计一种基于YOLO v5的视觉分拣零件系统，实现对传送带上的零件进行自动识别、分类和分拣，实现流水线的自动化操作。使用YOLO v5对工业相机采集到的图片进行零件的目标检测和分类，再通过控制分拣装置来移动零件。在设计过程中，需要进行数据集的采集和标注，模型的训练和调优，以及系统的硬件搭建和软件实现，并且实现高效、准确、稳定的零件自动化分拣。
 
 ## 参考资料
-[无损检测小白白的博客](https://blog.csdn.net/qq_42046837/article/details/120272969)[1](https://blog.csdn.net/qq_42046837/article/details/120272969)介绍了一个基于YOLO v5的多任务模型，可以同时检测和分割零件，该模型是作者的本科毕业项目。
-[抛到海里的博客](https://blog.csdn.net/qq_45701791/article/details/113992622)[2](https://blog.csdn.net/qq_45701791/article/details/113992622)教程了如何从零开始用YOLO v5训练自己的数据集，其中包括了如何创建环境、安装依赖、标注数据、修改配置文件等步骤。
-[Nines～的博客](https://blog.csdn.net/qq_42495740/article/details/118577143)[3](https://blog.csdn.net/qq_42495740/article/details/118577143)实战了一个基于YOLO v5的实时目标检测项目，可以在视频或图片中识别出不同类别的物体，并展示了效果图。
+[无损检测小白白的博客](https://blog.csdn.net/qq_42046837/article/details/120272969)[1](https://blog.csdn.net/qq_42046837/article/details/120272969)介绍了一个基于YOLO v5的多任务模型，可以同时检测和分割零件，该模型是作者的本科毕业项目。  
+[抛到海里的博客](https://blog.csdn.net/qq_45701791/article/details/113992622)[2](https://blog.csdn.net/qq_45701791/article/details/113992622)教程了如何从零开始用YOLO v5训练自己的数据集，其中包括了如何创建环境、安装依赖、标注数据、修改配置文件等步骤。  
+[Nines～的博客](https://blog.csdn.net/qq_42495740/article/details/118577143)[3](https://blog.csdn.net/qq_42495740/article/details/118577143)实战了一个基于YOLO v5的实时目标检测项目，可以在视频或图片中识别出不同类别的物体，并展示了效果图。  
