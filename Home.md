@@ -4,4 +4,20 @@
 ## 参考资料
 [无损检测小白白的博客](https://blog.csdn.net/qq_42046837/article/details/120272969)[1](https://blog.csdn.net/qq_42046837/article/details/120272969)介绍了一个基于YOLO v5的多任务模型，可以同时检测和分割零件，该模型是作者的本科毕业项目。  
 [抛到海里的博客](https://blog.csdn.net/qq_45701791/article/details/113992622)[2](https://blog.csdn.net/qq_45701791/article/details/113992622)教程了如何从零开始用YOLO v5训练自己的数据集，其中包括了如何创建环境、安装依赖、标注数据、修改配置文件等步骤。  
+
 [Nines～的博客](https://blog.csdn.net/qq_42495740/article/details/118577143)[3](https://blog.csdn.net/qq_42495740/article/details/118577143)实战了一个基于YOLO v5的实时目标检测项目，可以在视频或图片中识别出不同类别的物体，并展示了效果图。  
+
+[Train Custom Data · ultralytics/yolov5 Wiki · GitHub](https://github.com/ultralytics/yolov5/wiki/Train-Custom-Data)[1](https://github.com/ultralytics/yolov5/wiki/Train-Custom-Data): This page provides a tutorial on how to train custom data using YOLOv5 Pytorch format. It also explains how to create a dataset.yaml file and label images using Roboflow.  
+
+[YOLOv5 | PyTorch](https://pytorch.org/hub/ultralytics_yolov5/)[2](https://pytorch.org/hub/ultralytics_yolov5/): This page shows an example of loading a pretrained YOLOv5s model and passing an image for inference. It also describes the input and output formats of YOLOv5 and provides links to other resources.    
+
+[Object Detection and Tracking Using Yolo - IEEE Xplore](https://ieeexplore.ieee.org/document/9544598)[3](https://ieeexplore.ieee.org/document/9544598): This is a conference paper that presents an object detection and tracking system using YOLO. It also discusses the advantages and limitations of YOLO compared to other methods.  
+
+YOLOv5: An Automatic Food Detection System for Dietary Assessment: This is a journal paper that proposes a food detection system based on YOLOv5 for dietary assessment. It also evaluates the performance of YOLOv5 on two food image datasets and compares it with other models.  
+
+A Comparative Study of Object Detection Algorithms: SSD, Faster R-CNN, and YOLO: This is a conference paper that compares three popular object detection algorithms: SSD, Faster R-CNN, and YOLO. It also analyzes their strengths and weaknesses and provides suggestions for future research.  
+
+A Review on Deep Learning Techniques Applied to Semantic Segmentation: This is a survey paper that reviews various deep learning techniques applied to semantic segmentation, which is a task of assigning a label to each pixel in an image. It also covers some applications of semantic segmentation such as medical imaging and autonomous driving.  
+
+## 参考文献
+N. M. Krishna, R. Y. Reddy, M. S. C. Reddy, K. P. Madhav and G. Sudham, "Object Detection and Tracking Using Yolo," 2021 Third International Conference on Inventive Research in Computing Applications (ICIRCA), Coimbatore, India, 2021, pp. 1-7, doi: 10.1109/ICIRCA51532.2021.9544598.
