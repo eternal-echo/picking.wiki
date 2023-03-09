@@ -28,4 +28,6 @@ N. M. Krishna, R. Y. Reddy, M. S. C. Reddy, K. P. Madhav and G. Sudham, "Object 
 
 [P. Xin and Z. X. Dong, "Intellegent Coal Gangue Sorting System Based on YOLOv5," 2022 Asia Conference on Algorithms, Computing and Machine Learning (CACML), Hangzhou, China, 2022, pp. 482-486, doi: 10.1109/CACML55074.2022.00088.](https://ieeexplore.ieee.org/document/9852624)
 
-[L. Bohong and W. Xinpeng, "Garbage Detection Algorithm Based on YOLO v3," 2022 IEEE International Conference on Electrical Engineering, Big Data and Algorithms (EEBDA), Changchun, China, 2022, pp. 784-788, doi: 10.1109/EEBDA53927.2022.9744738.](https://ieeexplore.ieee.org/document/9744738/)
+[L. Bohong and W. Xinpeng, "Garbage Detection Algorithm Based on YOLO v3," 2022 IEEE International Conference on Electrical Engineering, Big Data and Algorithms (EEBDA), Changchun, China, 2022, pp. 784-788, doi: 10.1109/EEBDA53927.2022.9744738.](https://ieeexplore.ieee.org/document/9744738/)  
+
+[G. Yang et al., "Garbage Classification System with YOLOV5 Based on Image Recognition," 2021 IEEE 6th International Conference on Signal and Image Processing (ICSIP), Nanjing, China, 2021, pp. 11-18, doi: 10.1109/ICSIP52628.2021.9688725.](https://ieeexplore.ieee.org/document/9688725/)
